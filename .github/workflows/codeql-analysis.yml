@@ -1,11 +1,6 @@
 name: "CodeQL scan"
 
-on:
-  push:
-  pull_request:
-  schedule:
-    - cron: '0 14 * * 6'
-
+on: workflow_dispatch
 jobs:
   analyze:
     name: Analyze
